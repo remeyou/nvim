@@ -10,11 +10,11 @@ local NVIM_PATH = "~/AppData/Local/nvim"
 vim.opt.clipboard:append("unnamedplus")
 
 -- Ignore case sensitive when search
--- vim.opt.ignorecase = true
+vim.opt.ignorecase = true
 vim.opt.smartcase = true
 
 -- Do not highlight after searching
-vim.opt.hlsearch = false
+-- vim.opt.hlsearch = false
 
 -- brglng/vim-im-select env variables
 vim.g.im_select_enable_cmd_line = 0
@@ -36,7 +36,7 @@ require("lazy").setup(
 	{
 		"tpope/vim-surround",
 		"tpope/vim-repeat",
-		"brglng/vim-im-select",
+		-- "brglng/vim-im-select",
 		{
 			"folke/flash.nvim",
 			event = "VeryLazy",

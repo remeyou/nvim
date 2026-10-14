@@ -10,6 +10,10 @@ vim.opt.timeoutlen = 300
 -- vim.keymap.set({ "n", "x" }, "<leader>Y", '"+Y')
 -- vim.keymap.set({ "n", "x" }, "<leader>p", '"+p')
 -- vim.keymap.set({ "n", "x" }, "<leader>P", '"+P')
+vim.keymap.set({ "n", "x" }, "<leader>w", ':w<CR>')
+vim.keymap.set({ "n", "x" }, "<leader>q", ':q!<CR>')
+
+vim.keymap.set('n', '<Esc>', '<Esc>:nohlsearch<CR>', { silent = true })
 vim.keymap.set({ "n", "x" }, "\\", ":")
 
 vim.keymap.set({ "n", "x" }, "(", "?(<CR>vi)")
