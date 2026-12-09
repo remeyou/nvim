@@ -61,19 +61,16 @@ require("lazy").setup(
 		},
 		-- "rebelot/kanagawa.nvim",
 		"xiyaowong/transparent.nvim",
-		-- git config --global core.pager "nvim -R -c "AnsiEsc" -"
 		{
-			"powerman/vim-plugin-AnsiEsc",
+			'stevearc/oil.nvim',
+			---@module 'oil'
+			---@type oil.SetupOpts
+			opts = {},
+			-- Optional dependencies
+			dependencies = { { "nvim-mini/mini.icons", opts = {} } },
+			-- dependencies = { "nvim-tree/nvim-web-devicons" }, -- use if you prefer nvim-web-devicons
+			-- Lazy loading is not recommended because it is very tricky to make it work correctly in all situations.
 			lazy = false,
-			ft = { "git", "log" }, -- only load with Git environment
-			config = function()
-				vim.g.AnsiEsc_Colors = { ["1;31"] = "ErrorMsg" }
-			end,
-		},
-		{
-			"necrom4/calcium.nvim",
-			cmd = { "Calcium" },
-			opts = {}
 		}
 	},
 	{
